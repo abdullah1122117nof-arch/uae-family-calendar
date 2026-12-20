@@ -29,7 +29,6 @@
   function applyBranding(scope = document) {
     renameNode(scope);
     if (scope.querySelectorAll) scope.querySelectorAll("*").forEach(renameNode);
-    document.title = "WAQT";
     renameCalendarLabels();
   }
 
